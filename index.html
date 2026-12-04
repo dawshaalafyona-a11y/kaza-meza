@@ -13,42 +13,60 @@ body{font-family:Tahoma,"Segoe UI",system-ui,Arial,sans-serif;background:#07070d
 .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 88% 18%,rgba(110,40,200,.55),transparent 55%)}
 .wrap{max-width:620px;margin:0 auto;padding:18px 14px 32px}
 .card{background:linear-gradient(180deg,rgba(20,8,20,.88),rgba(8,8,16,.94));border:1px solid rgba(255,70,100,.35);border-radius:26px;padding:24px 16px 26px;box-shadow:0 0 34px rgba(220,20,50,.35),inset 0 0 60px rgba(0,0,0,.65)}
-.badge{text-align:center;margin:6px auto 4px}
-.badge span{display:inline-flex;align-items:center;justify-content:center;width:118px;height:118px;font-size:78px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3c5a7a,#12263e 70%);border:3px solid #c9a227;box-shadow:0 0 28px #f5b301,0 0 70px rgba(255,140,0,.55),inset 0 0 20px rgba(0,0,0,.6)}
+.badge{text-align:center;margin:6px auto 4px;background:none}
+.badge img{background:transparent;border:0}
 h1{text-align:center;font-size:52px;letter-spacing:2px;margin:12px 0 4px;background:linear-gradient(180deg,#fff,#ffc2cf 55%,#ff5f7e);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
 .sub{text-align:center;font-size:22px;letter-spacing:3px;color:#fff;font-weight:800}
 .line{width:110px;height:4px;margin:15px auto;border-radius:9px;background:linear-gradient(90deg,transparent,#ff3355,#ffb020,transparent);box-shadow:0 0 16px #ff3355}
+.hd-line{width:120px;height:3px;border-radius:2px;background:linear-gradient(90deg,transparent,#ff2e3d,#ff7a3d,transparent);margin:10px auto 0;box-shadow:0 0 12px #ff2e3d}
 .phone{text-align:center;font-size:22px;font-weight:800;margin:6px 0;direction:ltr;letter-spacing:.5px}
+.phone a{color:#fff;text-decoration:none;text-shadow:0 0 14px rgba(255,50,90,.55)}
 .chat{display:block;text-align:center;text-decoration:none;font-size:26px;font-weight:800;color:#ff9fb2;margin:14px 28px 2px;padding:8px 4px;text-shadow:0 0 14px rgba(255,50,90,.55)}
 .chat:hover{color:#fff}
-h2{text-align:center;font-size:26px;margin:34px 0 16px;color:#ff9fb2;text-shadow:0 0 16px rgba(255,50,90,.55)}
-h2 b{font-weight:800}
-h2 .en{direction:ltr;display:inline-block}
+h2{text-align:center;font-size:26px;font-weight:900;line-height:1.25;margin:34px 0 8px;background:linear-gradient(180deg,#fff,#ffd7db 28%,#ff2e3d 58%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 8px}
+h2 .en{direction:ltr;display:inline-block;font-size:26px;color:#ff9fb2;background:none;border:0;width:auto;height:auto;box-shadow:none;-webkit-text-fill-color:#ff9fb2;-webkit-background-clip:initial;background-clip:initial}
+h2::before,h2::after{content:none!important}
 table{width:100%;border-collapse:separate;border-spacing:5px}
 th{background:linear-gradient(180deg,#6b1020,#2e0818);border:1px solid rgba(255,80,110,.65);color:#ffe1e8;padding:13px 8px;font-size:15px;border-radius:11px;font-weight:800}
 td{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.13);text-align:center;padding:14px 8px;border-radius:11px;font-weight:700;font-size:16px}
 td.num{direction:ltr;font-variant-numeric:tabular-nums;font-size:17px}
-.games{margin-top:12px;display:grid;gap:14px}
-.games a{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;color:#fff;background:linear-gradient(90deg,rgba(255,40,70,.16),rgba(120,20,60,.16));border:1px solid rgba(255,80,110,.5);border-radius:16px;padding:16px;font-weight:800;font-size:19px;box-shadow:inset 0 0 18px rgba(255,50,90,.12)}
-.games a small{font-size:11px;color:#ffb3c0;font-weight:600;direction:ltr}
-.foot{text-align:center;color:#cbb;font-size:13px;margin:26px 0 0;line-height:1.9}
+.stk{display:flex;flex-direction:column;gap:11px;margin-top:26px}
+.lnk{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:13px 15px;text-decoration:none;color:#fff;min-height:64px}
+.lnk-big{min-height:84px;background:linear-gradient(135deg,rgba(255,46,61,.28),rgba(255,122,61,.12),rgba(255,255,255,.05));border-color:#ff4757;box-shadow:0 0 24px rgba(255,46,61,.4)}
+.lnk-ico{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.lnk-ico svg{flex:0 0 auto}
+.lnk-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.lnk-txt b{font-size:16px;line-height:1.3}
+.lnk-big .lnk-txt b{font-size:19px}
+.lnk-txt small{font-size:12px;color:#c9c9d4}
+.lnk-go{font-size:20px;color:#ffb0b8;flex:0 0 auto}
+.bar{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;width:100%;margin:18px 0 4px}
+.tile{position:relative;width:76px;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:#fff;padding:11px 6px 9px;border-radius:20px;overflow:hidden;border:1.5px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.05) 45%,rgba(255,255,255,.02));box-shadow:0 8px 22px rgba(0,0,0,.5),0 0 16px rgba(255,46,61,.4),0 0 20px var(--gc,#ff2e3d),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -8px 18px rgba(0,0,0,.25)}
+.tile-ico{position:relative;z-index:1;width:56px;height:56px;border-radius:14px;overflow:hidden;border:2px solid rgba(255,255,255,.4);box-shadow:0 0 14px var(--gc,#ff2e3d),0 0 24px rgba(255,46,61,.55),0 5px 16px rgba(0,0,0,.55)}
+.tile-ico img{width:100%;height:100%;object-fit:cover;display:block}
+.tile-label{position:relative;z-index:1;font-size:11px;font-weight:900;color:#ffd7db;text-shadow:0 0 10px rgba(255,46,61,.75);line-height:1.2;text-align:center}
+.mail{display:inline-block;margin:18px auto 0;color:#ffb0b8;font-size:13px;text-decoration:none;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:9px 14px;border-radius:20px;direction:ltr}
+.mail-wrap{text-align:center}
+.ft{margin-top:14px;font-size:11px;color:#7a7a88;text-align:center}
+.earn-desc{margin:16px auto 0;font-size:15px;font-weight:800;line-height:1.6;color:#fff;text-shadow:0 0 12px rgba(255,50,90,.55);padding:0 12px;max-width:340px;text-align:center}
 </style>
 </head>
 <body>
 <div class="bg"></div>
 <div class="wrap">
 <div class="card">
-<div class="badge"><img src="badge.png" alt="KAZA MEZA" style="width:150px;height:auto;display:block;margin:auto;filter:drop-shadow(0 0 18px rgba(245,179,1,.8))" />
+<div class="badge"><img src="badge.png" alt="KAZA MEZA" style="width:150px;height:auto;display:block;margin:auto;background:none;border:0;filter:drop-shadow(0 0 18px rgba(245,179,1,.8))" /></div>
 <h1>KAZA MEZA</h1>
 <div class="sub">DAWSHA<br>SUPER ADMIN</div>
 <div class="line"></div>
-<div class="phone">01114815672</div>
-<div class="phone">+201114815672</div>
+<div class="phone"><a href="https://wa.me/201114815672" target="_blank" rel="noopener">01114815672</a></div>
+<div class="phone"><a href="https://wa.me/201114815672" target="_blank" rel="noopener">+201114815672</a></div>
 <a class="chat" href="https://chat.kazamizachat.work.gd" target="_blank" rel="noopener">دخول موقع الدردشة</a>
 
 <h2>اسعار شحن <span class="en">Diamonds</span></h2>
+<div class="hd-line"></div>
 <table>
-<tr><th class="en">Diamonds</th><th>السعر</th></tr>
+<tr><th class="en" style="direction:ltr">Diamonds</th><th>السعر</th></tr>
 <tr><td class="num">5000</td><td>10 دولار</td></tr>
 <tr><td class="num">10000</td><td>20 دولار</td></tr>
 <tr><td class="num">20000</td><td>40 دولار</td></tr>
@@ -61,6 +79,7 @@ td.num{direction:ltr;font-variant-numeric:tabular-nums;font-size:17px}
 </table>
 
 <h2>تارجت المضيفين لدردشة كذا ميزة</h2>
+<div class="hd-line"></div>
 <table>
 <tr><th>التارجت</th><th>الأيام</th><th>الساعات</th><th>الاستلام</th></tr>
 <tr><td class="num">1500</td><td>15 يوم</td><td>ساعتين يوميا</td><td>2 دولار</td></tr>
@@ -75,14 +94,40 @@ td.num{direction:ltr;font-variant-numeric:tabular-nums;font-size:17px}
 <tr><td class="num">1000000</td><td>15 يوم</td><td>ساعتين يوميا</td><td>1855 دولار</td></tr>
 </table>
 
-<h2>الربح من لعب الألعاب</h2>
-<div class="games">
-<a href="https://d28ax32e2s4xea.cloudfront.net/mc/index_14.html?id=73937574" target="_blank" rel="noopener"><span>Magic Car</span><small>d28ax32e2s4xea.cloudfront.net</small></a>
-<a href="https://puzzlefarm.shareearn3.com/?code=10046136" target="_blank" rel="noopener"><span>Puzzle Farm</span><small>puzzlefarm.shareearn3.com</small></a>
-<a href="https://colorsort.shareearn1.com/?code=10030600" target="_blank" rel="noopener"><span>Color Sort</span><small>colorsort.shareearn1.com</small></a>
+<div class="stk">
+<a class="lnk lnk-big" href="https://chat.kazamizachat.work.gd" target="_blank" rel="noopener">
+<span class="lnk-ico" style="background:#ff2e3d"><svg width="20" height="20" viewBox="0 0 24 24" fill="#0a0a0f"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3ZM6.5 11.5a5.5 5.5 0 0 0 11 0H15a3 3 0 0 1-6 0H6.5Zm4.5 6a1 1 0 0 1 1 1v2.5h-2V18.5a1 1 0 0 1 1-1Z"/></svg></span>
+<span class="lnk-txt"><b>🔥 كذا ميزة | Kazamiza Chat</b><small>شات كتابي وصوتي | مكالمات صوتية وفيديو | دردشة عامة</small></span>
+<span class="lnk-go">↗</span>
+</a>
+<a class="lnk" href="https://is.gd/UMCJEL" target="_blank" rel="noopener">
+<span class="lnk-ico" style="background:#ffcc00"><svg width="20" height="20" viewBox="0 0 24 24" fill="#0a0a0f"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm5 17a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5Z"/></svg></span>
+<span class="lnk-txt"><b>تحميل تطبيق كذا ميزة</b><small>حمّل التطبيق وخليك جوّه دايمًا</small></span>
+<span class="lnk-go">↗</span>
+</a>
 </div>
 
-<p class="foot">KAZA MEZA | كذا ميزة<br>للتواصل: 01114815672</p>
+<div class="bar">
+<a class="tile" style="--gc:#ffe600" href="https://www.snapchat.com/add/dwshagamingxshu" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/e9110196e5dd42c7b3f08b28b97f87db985703006b2843d4a4dc257454df14a2/08371d59-3094-40e6-8475-d35d29225e1f.jpeg" alt="سناب شات" loading="lazy"></span><span class="tile-label">سناب شات</span></a>
+<a class="tile" style="--gc:#1877f2" href="https://www.facebook.com/share/1CVp4yikab/" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/6b8336ad71754906a7a7d73fa57ca652e4823ee9c2ce46548ef33c9809ca85ee/14fc2a4c-8eb3-42bf-8a18-97d8903d8bf6.jpeg" alt="فيسبوك" loading="lazy"></span><span class="tile-label">فيسبوك</span></a>
+<a class="tile" style="--gc:#25d366" href="https://whatsapp.com/channel/0029Vb9B0Np0QeaqSgaALx1Y" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/8a8c665a254a4def8778e59a3850382b1f594046908f4c1f941f02886f1b754b/dac90c27-7c59-4f62-bdf1-1eda6c0643b9.jpeg" alt="واتساب" loading="lazy"></span><span class="tile-label">واتساب</span></a>
+<a class="tile" style="--gc:#229ed9" href="https://t.me/astaragencee" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/60f5bf8f46894f8ca8d3f9c5384c3f6989e39e67831a421f9ba235c35ec950c5/491f431f-6a26-4bfe-9cb2-83bf4282d5f8.jpeg" alt="تيليجرام" loading="lazy"></span><span class="tile-label">تيليجرام</span></a>
+<a class="tile" style="--gc:#00f2ea" href="https://www.tiktok.com/@dawsha4u" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/1aaf9390138c491ba1175dfa2b368deadec1eca36d164450b4fe53d13daa4daf/b17c0cd7-2bc8-45d9-82e4-631535c5328d.jpeg" alt="تيك توك" loading="lazy"></span><span class="tile-label">تيك توك</span></a>
+<a class="tile" style="--gc:#ff0033" href="https://www.youtube.com/shorts/DtoMr8LSFkk" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/4e77ac1a5c004f9ebecbaebe674c55786aa531ea4b5949dfbc10c6c49441e234/d1f74c28-2c5e-4963-a0f0-37fea403f67c.jpeg" alt="يوتيوب" loading="lazy"></span><span class="tile-label">يوتيوب</span></a>
+</div>
+
+<div class="mail-wrap"><a class="mail" href="https://chat.kazamizachat.work.gd" target="_blank" rel="noopener">💬 https://chat.kazamizachat.work.gd</a></div>
+<div class="ft">SUPER ADMIN • DAWSHA</div>
+
+<h2>الربح من لعب الألعاب</h2>
+<div class="hd-line"></div>
+<div class="bar" dir="ltr">
+<a class="tile" style="--gc:#00b4ff" href="https://d28ax32e2s4xea.cloudfront.net/mc/index_14.html?id=73937574" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/79b2c8107619437ea1fb14253e75f31aad646bde52874143a5804dcc5f57d4d0/b3e806ce-b724-4343-be4a-4e5bca3f6004.jpeg" alt="Magic Car" loading="lazy"></span><span class="tile-label">Magic Car</span></a>
+<a class="tile" style="--gc:#7ee787" href="https://puzzlefarm.shareearn3.com/?code=10046136" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/55c70d81fce4427e94995dd71673894e1fac7dfc3f4345518cae4da7370c87e0/4065c838-0618-4f28-a573-f1eb872cfaf0.jpeg" alt="Puzzle Farm" loading="lazy"></span><span class="tile-label">Puzzle Farm</span></a>
+<a class="tile" style="--gc:#ff69b4" href="https://colorsort.shareearn1.com/?code=10030600" target="_blank" rel="noopener"><span class="tile-ico"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af04d1e6440cdf9309ddb8a/400bcedca1b24583b48a459202fd8aa9979524520dc14dafa6bfacb8f907e48d/28c4a687-95e7-4f82-b871-c90c9ab85eae.jpeg" alt="Color Sort" loading="lazy"></span><span class="tile-label">Color Sort</span></a>
+</div>
+<div class="earn-desc">اختار لعبتك، العب لمدة 7 ايام واربح 350 جنية مصري فودافون كاش من SUPER ADMIN + ارباحك داخل اللعبة</div>
+
 </div>
 </div>
 </body>
